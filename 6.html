@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AVS CLASSES | NCERT Books (Direct Subject Pages)</title>
+<style>
+  *{box-sizing:border-box}
+  body{font-family:Poppins,system-ui,Segoe UI,Roboto,Arial;margin:0;background:linear-gradient(90deg,#e0eafc,#cfdef3);color:#222}
+  header{position:sticky;top:0;z-index:50;background:#004aad;color:#fff;text-align:center;padding:16px 12px;box-shadow:0 3px 10px rgba(0,0,0,.2)}
+  nav{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+  nav a{color:#fff;text-decoration:none;opacity:.95}
+  nav a:hover{color:#ffe082}
+  .btn{display:inline-block;background:#004aad;color:#fff;border:0;border-radius:10px;padding:10px 14px;cursor:pointer;transition:.2s;text-decoration:none;margin:6px}
+  .btn:hover{transform:translateY(-1px);background:#0b63e6}
+  section{max-width:1100px;margin:22px auto;background:#fff;padding:18px;border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,.1)}
+  .hero{background:linear-gradient(90deg,#a8edea,#fed6e3);text-align:center}
+  .hero h1{color:#004aad;margin:.5rem 0}
+  h2{color:#004aad;text-align:center;margin:0 0 10px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:12px}
+  .card{background:#f1f5ff;border:1px solid #cfe0ff;border-radius:12px;padding:14px}
+  .card h3{margin:6px 0 10px}
+  .contact{text-align:center}
+  iframe{width:100%;height:300px;border:0;border-radius:10px;margin-top:10px}
+  footer{background:#004aad;color:#fff;text-align:center;padding:14px;margin-top:22px}
+  /* Modal */
+  .modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);align-items:center;justify-content:center;z-index:200}
+  .modal.active{display:flex}
+  .modal-card{background:#fff;width:92%;max-width:420px;border-radius:12px;padding:16px;position:relative}
+  .close{position:absolute;right:12px;top:8px;font-size:20px;cursor:pointer}
+  .field{margin:8px 0}
+  input,select,textarea{width:100%;padding:10px;border:1px solid #ccc;border-radius:8px}
+</style>
+</head>
+<body>
+  <header>
+    <h1>AVS CLASSES</h1>
+    <p>Run by Vibha Singh & Anamika Singh — Nangli Vihar, New Delhi</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#courses">Courses</a>
+      <a href="#books">NCERT Books</a>
+      <a href="#contact">Contact</a>
+      <button class="btn" onclick="openModal()">Enquiry</button>
+    </nav>
+  </header>
+
+  <section class="hero" id="about">
+    <h1>Empowering Students in Nangli Vihar</h1>
+    <p>Quality coaching for Classes 6–12 with strong fundamentals, practice, and personal attention.</p>
+    <button class="btn" onclick="openModal()">Book a Free Demo</button>
+  </section>
+
+  <section id="courses">
+    <h2>Our Courses</h2>
+    <div class="grid">
+      <div class="card"><h3>Class 6–8 Foundation</h3><p>Concept-building — Maths, Science, English, SST.</p></div>
+      <div class="card"><h3>Class 9–10 Boards</h3><p>Full syllabus + tests + doubt solving.</p></div>
+      <div class="card"><h3>Class 11–12 (Science)</h3><p>PCM / PCB with rigorous practice.</p></div>
+    </div>
+  </section>
+
+  <!-- NCERT SUBJECT PAGES (stable, no errors) -->
+  <section id="books">
+    <h2>📚 Official NCERT Textbooks (English • Direct Subject Pages)</h2>
+    <p style="text-align:center;">Click a subject to open its official NCERT page. From there, download the full book or chapter PDFs.</p>
+
+    <!-- Class 6 -->
+    <div class="grid">
+      <div class="card">
+        <h3>Class 6</h3>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?femh1=0-14">Mathematics</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?fesc1=0-16">Science</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?fehi1=0-11">History</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?fege1=0-10">Geography</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?fess1=0-09">Civics</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?fehs1=0-10">English</a>
+      </div>
+
+      <!-- Class 7 -->
+      <div class="card">
+        <h3>Class 7</h3>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?emhm1=0-15">Mathematics</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?gesc1=0-18">Science</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?gehi1=0-10">History</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?gege1=0-10">Geography</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?gess1=0-09">Civics</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?gehc1=0-10">English</a>
+      </div>
+
+      <!-- Class 8 -->
+      <div class="card">
+        <h3>Class 8</h3>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?hemh1=0-16">Mathematics</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?hesc1=0-18">Science</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?hehi1=0-10">History</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?hege1=0-06">Geography</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?hess1=0-10">Civics</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?hehd1=0-10">English</a>
+      </div>
+
+      <!-- Class 9 -->
+      <div class="card">
+        <h3>Class 9</h3>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?iemh1=0-15">Mathematics</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?iesc1=0-15">Science</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?iehi1=0-12">History</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?iege1=0-06">Geography</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?iess1=0-10">Civics</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?ieco1=0-04">Economics</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?iebe1=0-11">English – Beehive</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?iemo1=0-10">English – Moments</a>
+      </div>
+
+      <!-- Class 10 -->
+      <div class="card">
+        <h3>Class 10</h3>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?jemh1=0-15">Mathematics</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?jesc1=0-16">Science</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?jehi1=0-08">History</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?jege1=0-07">Geography</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?jess1=0-10">Civics</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?jeec1=0-05">Economics</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?jefl1=0-11">English – First Flight</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?jeff1=0-10">English – Footprints</a>
+      </div>
+
+      <!-- Class 11 -->
+      <div class="card">
+        <h3>Class 11</h3>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?keph1=0-15">Physics</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?kech1=0-14">Chemistry</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?kebi1=0-22">Biology</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?kemh1=0-16">Mathematics</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?kehb1=0-14">English – Hornbill</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?kesp1=0-08">English – Snapshots</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?keec1=0-06">Economics – Micro</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?kees1=0-09">Economics – Statistics</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?keac1=0-08">Accountancy – Part I</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?keac2=0-06">Accountancy – Part II</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?kebs1=0-10">Business Studies</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?kehs1=0-24">History</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?keps1=0-10">Political Science – Theory</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?kepi1=0-10">Political Science – Indian Constitution</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?kegy1=0-16">Geography – Fundamentals</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?kegi1=0-15">Geography – India Physical</a>
+      </div>
+
+      <!-- Class 12 -->
+      <div class="card">
+        <h3>Class 12</h3>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?leph1=0-14">Physics</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?lech1=0-16">Chemistry</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?lebi1=0-16">Biology</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?lemh1=0-13">Mathematics</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?lefl1=0-14">English – Flamingo</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?levs1=0-08">English – Vistas</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?leec1=0-06">Economics – Macro</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?leie1=0-10">Economics – Indian Economic Development</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?leac1=0-05">Accountancy – Part I</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?leac2=0-06">Accountancy – Part II</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?lebs1=0-08">Business Studies – Part I</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?lebs2=0-06">Business Studies – Part II</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?lehs1=0-12">History – Part I</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?lehs2=0-10">History – Part II</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?lehs3=0-10">History – Part III</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?leps1=0-09">Political Science – Contemporary World</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?lepi1=0-09">Political Science – India Since Independence</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?legy1=0-10">Geography – Human Geography</a>
+        <a class="btn" target="_blank" href="https://ncert.nic.in/textbook.php?legi1=0-12">Geography – India People & Economy</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact">
+      <p><strong>Phone:</strong> <a href="tel:+919354345243">93543 45243</a> | <a href="tel:+918285834453">82858 34453</a></p>
+      <p><strong>Email:</strong> <a href="mailto:yuvirajput938@gmail.com">yuvirajput938@gmail.com</a></p>
+      <p><strong>WhatsApp:</strong> <a target="_blank" href="https://wa.me/919354345243">Message 93543 45243</a> • <a target="_blank" href="https://wa.me/918285834453">Message 82858 34453</a></p>
+      <p><strong>Location:</strong> Nangli Vihar, New Delhi</p>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3507.625425826346!2d77.0298269751124!3d28.621450784714874!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d04c41c0b2e71%3A0x88e3a06e9a1761c8!2sNangli%20Vihar%20Extension%2C%20Baprola%2C%20New%20Delhi%2C%20Delhi%20110043!5e0!3m2!1sen!2sin!4v1731352307211!5m2!1sen!2sin"
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 AVS CLASSES • Built by Vibha Singh & Anamika Singh</p>
+  </footer>
+
+  <!-- Enquiry Modal -->
+  <div class="modal" id="modal">
+    <div class="modal-card">
+      <span class="close" onclick="closeModal()">×</span>
+      <h3>Admission Enquiry</h3>
+      <div class="field"><input id="name" placeholder="Your name" required></div>
+      <div class="field"><input id="phone" placeholder="Your phone" required></div>
+      <div class="field">
+        <select id="course">
+          <option>Class 6–8 Foundation</option>
+          <option>Class 9–10 Boards</option>
+          <option>Class 11–12 (Science)</option>
+        </select>
+      </div>
+      <div class="field"><textarea id="message" rows="3" placeholder="Your message (optional)"></textarea></div>
+      <button class="btn" onclick="sendEnquiry()">Send Enquiry on WhatsApp</button>
+    </div>
+  </div>
+
+<script>
+const modal=document.getElementById('modal');
+function openModal(){modal.classList.add('active');}
+function closeModal(){modal.classList.remove('active');}
+function sendEnquiry(){
+  const name=document.getElementById('name').value.trim();
+  const phone=document.getElementById('phone').value.trim();
+  const course=document.getElementById('course').value;
+  const msg=document.getElementById('message').value.trim();
+  if(!name||!phone){alert('Please fill your name and phone');return;}
+  const text=`*New Enquiry — AVS CLASSES*%0A*Name:* ${encodeURIComponent(name)}%0A*Phone:* ${encodeURIComponent(phone)}%0A*Course:* ${encodeURIComponent(course)}%0A*Message:* ${encodeURIComponent(msg)}`;
+  window.open(`https://wa.me/919354345243?text=${text}`,'_blank');
+  window.open(`https://wa.me/918285834453?text=${text}`,'_blank');
+  closeModal();
+  alert("Thanks! We’ll reply on WhatsApp shortly.");
+}
+</script>
+</body>
+</html>
